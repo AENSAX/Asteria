@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Asteria Companion",
+  "short_name": "Asteria",
+  "version": "0.1.0",
+  "description": "Asteria 浏览器助手，为网页与本地收藏提供协作功能。",
+  "permissions": ["storage", "activeTab"],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png",
+    "256": "icons/256.png"
+  },
+  "action": {
+    "default_title": "Asteria Companion",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["content/page-source.js"],
+    "run_at": "document_start",
+    "all_frames": true,
+    "world": "ISOLATED"
+  }]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asteria Companion</title>
+  <link rel="icon" href="../icons/32.png">
+  <link rel="stylesheet" href="theme.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header class="title-bar">
+    <img src="../icons/48.png" width="24" height="24" alt="">
+    <h1>Asteria Companion</h1>
+  </header>
+  <div class="section-bar">网页</div>
+  <main>
+    <div class="setting-row">
+      <span id="source-label">拖图附加页面来源</span>
+      <button id="source-toggle" type="button" aria-labelledby="source-label source-toggle" aria-pressed="false" disabled>读取中</button>
+    </div>
+    <section aria-labelledby="page-heading">
+      <h2 id="page-heading">当前页面</h2>
+      <p id="page-url" class="page-url" dir="auto">读取中</p>
+    </section>
+    <div class="feedback" role="status" aria-live="polite" hidden>
+      <span id="feedback-text"></span>
+      <button id="retry" type="button">重试</button>
+    </div>
+  </main>
+</body>
+</html>
